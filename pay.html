@@ -54,7 +54,7 @@
   function show(text) { msg.textContent = text; msg.hidden = false; }
 
   var uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
-  if (!/^(test|live)_gck_[A-Za-z0-9]+$/.test(clientKey) || !uuid.test(customerKey) || !uuid.test(orderId) || !Number.isInteger(amount) || amount <= 0) {
+  if (!/^(test|live)_gck_[A-Za-z0-9_]+$/.test(clientKey) || !uuid.test(customerKey) || !uuid.test(orderId) || !Number.isInteger(amount) || amount <= 0) {
     show('결제 정보를 불러오지 못했어요.\n앱의 주문 내역에서 다시 결제해 주세요.');
     return;
   }
