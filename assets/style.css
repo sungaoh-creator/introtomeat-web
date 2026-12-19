@@ -1,0 +1,29 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+:root{--ink:#111;--soft:#4a4a4a;--faint:#8a8a8a;--line:#e6e6e6;--accent:#b3261e;--gold:#b08d57;--gold-soft:#f6efe3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.7;word-break:keep-all}
+a{color:var(--ink)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header img{height:40px;display:block}
+nav a{margin-left:16px;text-decoration:none;font-size:15px;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:56px 0 40px}
+.hero img{width:min(420px,90%)}
+.hero p{font-size:18px;color:var(--soft);margin:24px 0 0}
+section{padding:28px 0;border-top:1px solid var(--line)}
+h1{font-size:28px;margin:40px 0 8px}
+h2{font-size:20px;margin:0 0 12px}
+h3{font-size:17px;margin:28px 0 8px}
+.tag{display:inline-block;background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;margin:0 6px 6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:120px;color:var(--soft);font-weight:600}
+.btns a{display:inline-block;margin:8px 8px 0 0;padding:10px 18px;border:1.5px solid var(--ink);border-radius:10px;text-decoration:none;font-weight:600}
+.btns a.primary{background:var(--ink);color:#fff}
+.doc{font-size:15px}
+.doc li{margin:4px 0}
+.muted{color:var(--faint);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 48px;font-size:13px;color:var(--faint)}
+footer a{color:var(--faint)}
